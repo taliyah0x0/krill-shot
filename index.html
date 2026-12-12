@@ -247,29 +247,20 @@ var PROMPTS=[
 "Twelfth Night,Much Ado About Nothing,The Merchant of Venice,The Taming of the Shrew,As You Like It,Richard III|richard the third,Henry V|henry the fifth",
 "Antony and Cleopatra|antony cleopatra,The Winter's Tale,Measure for Measure,The Comedy of Errors,Coriolanus,Titus Andronicus,Richard II|richard the second,Henry IV|henry iv part 1|henry iv part 2|henry the fourth,The Merry Wives of Windsor,Love's Labour's Lost|loves labors lost",
 "Cymbeline,Pericles,Timon of Athens,Troilus and Cressida,King John,Henry VI|henry vi part 1|henry vi part 2|henry vi part 3|henry the sixth,Henry VIII|henry the eighth,All's Well That Ends Well,The Two Gentlemen of Verona|two gentlemen of verona,The Two Noble Kinsmen|two noble kinsmen"]},
-{q:"Name an element whose symbol is a single letter",g:[
-"Hydrogen,Oxygen,Carbon","Nitrogen,Potassium","Sulfur|sulphur,Fluorine,Iodine,Uranium","Phosphorus,Boron","Tungsten,Vanadium,Yttrium"]},
 {q:"Name a landlocked country",g:[
 "Switzerland,Austria,Mongolia",
 "Nepal,Bolivia,Afghanistan,Hungary,Ethiopia,Paraguay",
 "Czechia|czech republic,Kazakhstan,Luxembourg,Serbia,Uganda,Zimbabwe,Chad,Vatican City|vatican|holy see,Slovakia,Laos,Bhutan,Mali",
 "Zambia,Botswana,Rwanda,Belarus,Niger,Liechtenstein,Andorra,Uzbekistan,Armenia,Malawi,San Marino,South Sudan,Moldova,Azerbaijan",
 "Burkina Faso,Burundi,Central African Republic,Eswatini|swaziland,Kosovo,Kyrgyzstan,Lesotho,North Macedonia|macedonia,Tajikistan,Turkmenistan"]},
-{q:"Name a country that borders China",g:[
-"Russia,India,Mongolia","North Korea,Vietnam,Nepal","Pakistan,Kazakhstan,Myanmar|burma","Afghanistan,Laos,Bhutan","Kyrgyzstan,Tajikistan"]},
 {q:"Name a US president who served before 1900",last:true,g:[
 "Washington,Lincoln,Jefferson","Adams,Jackson,Grant,Madison","Monroe,Johnson,McKinley,Polk,Cleveland","Garfield,Tyler,Taylor,Van Buren,Harrison","Fillmore,Pierce,Buchanan,Hayes,Arthur"]},
-{q:"Name a capital city in South America",g:[
-"Buenos Aires,Lima","Bogota,Santiago,Brasilia","Caracas,Quito","La Paz,Sucre,Montevideo","Asuncion,Georgetown,Paramaribo"]},
-{q:"Name a country whose name ends in stan",g:[
-"Pakistan,Afghanistan","Kazakhstan","Uzbekistan","Turkmenistan","Kyrgyzstan,Tajikistan"]},
 {q:"Name a US state capital",g:[
 "Sacramento,Austin,Boston,Atlanta",
 "Denver,Phoenix,Honolulu,Nashville,Albany,Salt Lake City,Tallahassee,Juneau",
 "Columbus,Indianapolis,Oklahoma City,Raleigh,Richmond,Boise,Santa Fe,Little Rock,Baton Rouge,Madison,Saint Paul|st paul,Olympia,Salem",
 "Des Moines,Lansing,Harrisburg,Hartford,Providence,Trenton,Annapolis,Montgomery,Jackson,Springfield,Topeka,Cheyenne,Columbia,Charleston,Lincoln",
 "Augusta,Montpelier,Concord,Dover,Frankfort,Jefferson City,Helena,Bismarck,Pierre,Carson City"]},
-{q:"Name a noble gas",g:["Helium,Neon","Argon","Krypton,Xenon","Radon","Oganesson"]},
 {q:"Name a country in Africa",g:[
 "Egypt,South Africa,Nigeria,Kenya",
 "Morocco,Ethiopia,Ghana,Madagascar,Uganda,Tanzania",
@@ -279,10 +270,6 @@ var PROMPTS=[
 {q:"Name a word from the NATO phonetic alphabet",g:[
 "Alfa|alpha,Bravo,Charlie","Delta,Foxtrot,Tango,Echo","Whiskey|whisky,Zulu,Romeo,Oscar,Victor,Kilo",
 "Sierra,Golf,Hotel,Mike,Papa,Yankee,X-ray,Juliett|juliet","India,Lima,November,Quebec,Uniform"]},
-{q:"Name a country in Oceania",g:[
-"Australia,New Zealand","Fiji","Papua New Guinea,Samoa","Tonga,Vanuatu,Solomon Islands,Palau","Micronesia,Marshall Islands,Kiribati,Nauru,Tuvalu"]},
-{q:"Name a country that starts with the letter M",g:[
-"Mexico","Morocco,Malaysia,Madagascar,Mongolia","Monaco,Mali,Malta,Maldives,Mozambique","Myanmar,Moldova,Montenegro,Malawi,Mauritius","Mauritania,Micronesia,Marshall Islands"]},
 {q:"Name a US state",g:[
 "California,Texas,New York,Florida",
 "Hawaii,Alaska,Ohio,Washington,Colorado,Georgia,Arizona,Illinois,Michigan,Nevada",
@@ -303,79 +290,39 @@ var PROMPTS=[
 "Norway,Belgium,Austria,Denmark,Russia,Ukraine,Finland,Iceland,Croatia,Czechia|czech republic,Hungary",
 "Romania,Turkey|turkiye,Bulgaria,Serbia,Slovakia,Slovenia,Luxembourg,Estonia,Lithuania,Latvia,Monaco,Malta,Albania,Belarus,Vatican City|vatican|holy see,Cyprus",
 "Bosnia and Herzegovina|bosnia,Montenegro,North Macedonia|macedonia,Moldova,Kosovo,Liechtenstein,Andorra,San Marino"]},
-{q:"Name a sign of the zodiac",g:[
-"Leo,Scorpio","Gemini,Aries,Virgo","Taurus,Cancer,Pisces","Libra,Aquarius","Sagittarius,Capricorn"]},
-{q:"Name a country in South America",g:[
-"Brazil,Argentina","Peru,Colombia,Chile","Venezuela,Ecuador","Bolivia,Uruguay,Paraguay","Guyana,Suriname"]},
 {q:"Name a country in Asia",g:[
 "China,Japan,India",
 "South Korea|korea,Thailand,Vietnam,Philippines,Indonesia,Singapore",
 "North Korea,Pakistan,Malaysia,Nepal,Mongolia,Saudi Arabia,Iran,Iraq,Israel,Afghanistan,Taiwan,Turkey|turkiye",
 "Bangladesh,Sri Lanka,Cambodia,Laos,Myanmar|burma,Kazakhstan,United Arab Emirates|uae,Qatar,Syria,Jordan,Lebanon,Bhutan,Kuwait,Yemen,Uzbekistan",
 "Maldives,Brunei,Oman,Bahrain,Kyrgyzstan,Tajikistan,Turkmenistan,Timor Leste|east timor,Armenia,Azerbaijan,Georgia,Palestine,Russia,Cyprus"]},
-{q:"Name a country in Central America",g:["Costa Rica,Panama","Guatemala","Honduras,Nicaragua","El Salvador","Belize"]},
-{q:"Name a Canadian province or territory",g:["Ontario,Quebec,British Columbia","Alberta","Nova Scotia,Manitoba,Saskatchewan","Newfoundland and Labrador|newfoundland,New Brunswick,Yukon,Prince Edward Island|pei","Northwest Territories,Nunavut"]},
-{q:"Name one of the Seven Wonders of the Ancient World",g:[
-"Great Pyramid of Giza|great pyramid|pyramid of giza|pyramids of giza|pyramids|pyramid","Hanging Gardens of Babylon|hanging gardens",
-"Colossus of Rhodes|colossus,Lighthouse of Alexandria|pharos of alexandria|pharos|lighthouse","Statue of Zeus at Olympia|statue of zeus|zeus",
-"Temple of Artemis at Ephesus|temple of artemis|artemis,Mausoleum at Halicarnassus|mausoleum of halicarnassus|mausoleum"]},
 {q:"Name a prime number under 100",g:["2,3,5,7","11,13,17","19,23,29,31","37,41,43,47,53","59,61,67,71,73,79,83,89,97"]},
-{q:"Name a US state that borders Canada",g:["Washington,New York,Alaska","Maine,Michigan,Montana","Minnesota,Vermont,North Dakota","Idaho,New Hampshire","Ohio,Pennsylvania"]},
-{q:"Name a country that borders Germany",g:["France,Poland","Austria,Switzerland","Netherlands|holland,Belgium","Denmark,Czechia|czech republic","Luxembourg"]},
-{q:"Name a country that borders Brazil",g:["Argentina,Colombia","Peru,Venezuela","Uruguay,Paraguay,Bolivia","Guyana","Suriname,French Guiana|france"]},
-{q:"Name a member of the G7",g:["United States|usa|us|america|united states of america,Germany","United Kingdom|uk|britain|great britain,France","Japan","Canada","Italy"]},
-{q:"Name a US state that starts with the letter M",g:["Michigan,Massachusetts","Mississippi,Minnesota","Montana,Maine","Maryland","Missouri"]},
-{q:"Name a US state that starts with the letter N",g:["New York","New Jersey,Nevada","New Mexico,North Carolina","Nebraska,New Hampshire","North Dakota"]},
-{q:"Name an Ivy League school",g:["Harvard,Yale","Princeton","Columbia,Brown","Cornell,Dartmouth","University of Pennsylvania|penn|upenn"]},
-{q:"Name one of the Great Lakes",g:["Superior|lake superior","Michigan|lake michigan","Erie|lake erie","Huron|lake huron","Ontario|lake ontario"]},
-{q:"Name a Nordic country",g:["Sweden","Norway","Denmark","Finland","Iceland"]},
-{q:"Name a country in the Caribbean",g:["Cuba,Jamaica","Dominican Republic,Haiti,Bahamas","Barbados,Trinidad and Tobago|trinidad","Saint Lucia|st lucia,Grenada,Antigua and Barbuda|antigua","Dominica,Saint Kitts and Nevis|st kitts and nevis|st kitts|saint kitts,Saint Vincent and the Grenadines|st vincent|saint vincent"]},
-{q:"Name a US president who served after 1950",last:true,g:["Obama,Trump,Biden","Kennedy|jfk,Clinton,Bush,Reagan","Nixon","Carter,Johnson|lbj,Eisenhower","Ford,Truman"]},
-{q:"Name a halogen",g:["Chlorine","Fluorine","Iodine,Bromine","Astatine","Tennessine"]},
 {q:"Name a country that starts with the letter S",g:[
 "Spain,Sweden,Switzerland","South Africa,Saudi Arabia,Singapore,South Korea","Serbia,Syria,Somalia,Sudan,Sri Lanka,Senegal",
 "Slovakia,Slovenia,Samoa,South Sudan,Sierra Leone,Seychelles,Suriname",
 "San Marino,Solomon Islands,Saint Lucia|st lucia,Saint Kitts and Nevis|st kitts and nevis|st kitts,Saint Vincent and the Grenadines|st vincent,Sao Tome and Principe|sao tome"]},
-{q:"Name a country that starts with the letter B",g:["Brazil","Belgium,Bahamas,Bolivia","Bangladesh,Bulgaria,Barbados,Belarus","Belize,Botswana,Bahrain,Bhutan,Bosnia and Herzegovina|bosnia","Benin,Brunei,Burkina Faso,Burundi"]},
-{q:"Name a planet or dwarf planet in our solar system",g:["Earth,Mars","Jupiter,Saturn,Venus","Mercury,Neptune,Pluto","Uranus","Ceres,Eris,Haumea,Makemake"]},
 {q:"Name a pasta shape",g:[
 "Spaghetti,Penne,Macaroni","Fusilli,Linguine,Fettuccine,Lasagna|lasagne,Ravioli","Rigatoni,Farfalle|bow tie|bowtie,Tortellini,Angel Hair|capellini,Ziti,Orzo",
 "Gnocchi,Rotini,Tagliatelle,Pappardelle,Bucatini,Orecchiette,Cannelloni,Manicotti,Shells|conchiglie",
 "Cavatappi,Ditalini,Gemelli,Campanelle,Radiatori,Vermicelli,Tortelloni,Paccheri,Casarecce,Mafaldine,Strozzapreti,Trofie,Cavatelli"]},
-{q:"Name a punctuation mark",g:[
-"Period|full stop,Comma,Question Mark","Exclamation Point|exclamation mark,Apostrophe,Quotation Marks|quotation mark|quotes","Colon,Semicolon,Hyphen,Parentheses|parenthesis",
-"Dash|em dash|en dash,Slash","Ellipsis,Braces|curly brackets,Square Brackets|brackets"]},
 {q:"Name a keyboard key that is not a letter or a number",g:[
 "Enter|return,Space|spacebar|space bar,Shift","Backspace|delete,Tab,Escape|esc,Control|ctrl","Caps Lock,Alt|option,Command|cmd",
 "Function|fn,Windows|win,Home,End,Insert,Page Up,Page Down","Print Screen,Scroll Lock,Num Lock,Pause|break"]},
-{q:"Name a polygon",g:[
-"Triangle,Square","Pentagon,Hexagon,Octagon,Rectangle","Rhombus|diamond,Trapezoid|trapezium,Parallelogram",
-"Heptagon|septagon,Nonagon,Decagon,Quadrilateral,Kite","Dodecagon,Hendecagon|undecagon,Icosagon"]},
 {q:"Name an instrument in a symphony orchestra",g:[
 "Violin,Flute,Trumpet","Cello,Clarinet,Trombone,Harp","Viola,Oboe,Tuba,French Horn|horn,Double Bass|bass|contrabass,Timpani|kettledrum",
 "Bassoon,Piccolo,Cymbals,Xylophone,Triangle,Snare Drum|snare,Bass Drum",
 "English Horn|cor anglais,Contrabassoon,Bass Clarinet,Celesta,Glockenspiel,Tubular Bells|chimes,Gong|tam tam,Marimba"]},
-{q:"Name a month that has 31 days",g:["December","January","July,August","March,October","May"]},
 {q:"Name a mammal that lives in the sea",g:[
 "Dolphin,Whale","Orca|killer whale,Seal","Sea Lion,Manatee,Sea Otter|otter,Walrus",
 "Porpoise,Narwhal,Beluga|beluga whale,Humpback Whale|humpback,Blue Whale,Polar Bear",
 "Dugong,Sperm Whale,Gray Whale|grey whale,Bowhead Whale|bowhead,Fin Whale,Minke Whale|minke,Elephant Seal,Fur Seal,Right Whale"]},
-{q:"Name one of the five oceans",g:["Pacific|pacific ocean","Atlantic|atlantic ocean","Indian|indian ocean","Arctic|arctic ocean","Southern|southern ocean|antarctic|antarctic ocean"]},
 {q:"Name a type of shark",strip:/\s*sharks?\s*$/i,g:[
 "Great White|white,Hammerhead","Tiger,Whale,Bull","Mako,Nurse,Reef,Blue",
 "Thresher,Basking,Lemon,Leopard,Goblin","Greenland,Megamouth,Wobbegong,Angel,Sand Tiger,Zebra,Cookiecutter,Blacktip,Whitetip|oceanic whitetip,Porbeagle,Frilled,Dogfish|spiny dogfish"]},
-{q:"Name a depth zone of the ocean",strip:/\s*zone\s*$/i,g:["Sunlight|epipelagic","Twilight|mesopelagic","Midnight|bathypelagic","Abyssal|abyss|abyssopelagic","Hadal|hadalpelagic|trench|trenches"]},
 {q:"Name a Greek god or goddess",g:[
 "Zeus,Poseidon,Hades","Athena,Apollo,Aphrodite,Ares","Hermes,Artemis,Hera,Dionysus","Hephaestus,Demeter,Persephone,Eros,Nike",
 "Hestia,Pan,Hecate,Helios,Nemesis,Iris,Hypnos,Thanatos,Selene,Eos,Tyche,Morpheus"]},
 {q:"Name a metric prefix",g:["Kilo,Mega","Giga,Milli,Centi","Micro,Nano,Tera","Deci,Pico,Deca|deka,Hecto,Peta","Femto,Atto,Exa,Zetta,Yotta,Zepto,Yocto,Ronna,Quetta,Ronto,Quecto"]},
-{q:"Name an animal of the Chinese zodiac",g:["Dragon,Tiger","Rat,Monkey,Snake","Horse,Rabbit,Dog","Pig,Ox,Rooster","Goat|sheep|ram"]},
-{q:"Name a layer of Earth's atmosphere",g:["Stratosphere","Troposphere","Mesosphere","Exosphere","Thermosphere"]},
-{q:"Name one of the five basic tastes",g:["Sweet","Salty|salt","Sour","Bitter","Umami|savory"]},
-{q:"Name a color of the Olympic rings",g:["Blue","Red","Yellow","Green","Black"]},
-{q:"Name a note in do re mi",g:["Do","Re,Mi","Fa","Sol|so,La","Ti|si"]},
-{q:"Name a county in the San Francisco Bay Area",g:["San Francisco","Santa Clara,Alameda","San Mateo,Marin","Napa,Sonoma,Contra Costa","Solano"]},
-{q:"Name one of Taiwan's six special municipalities",g:["Taipei","Kaohsiung","Taichung,Tainan","New Taipei","Taoyuan"]},
 {q:"Name a country in the European Union",g:[
 "France,Germany,Italy,Spain","Netherlands|holland,Belgium,Ireland,Poland,Sweden,Greece,Portugal","Austria,Denmark,Finland,Czechia|czech republic,Hungary,Romania",
 "Croatia,Bulgaria,Slovakia,Slovenia,Luxembourg,Estonia","Lithuania,Latvia,Malta,Cyprus"]},
@@ -438,7 +385,61 @@ var PROMPTS=[
 {q:"Name a currency",g:[
 "Dollar,Euro,Pound|pound sterling","Yen,Peso,Yuan|renminbi|rmb,Rupee,Franc","Won,Ruble|rouble,Dinar,Krona|krone|kroner,Real,Rand,Baht,Lira",
 "Shekel,Dirham,Riyal|rial,Zloty,Ringgit,Rupiah,Dong,Forint,Shilling",
-"Koruna,Leu,Lev,Hryvnia,Tenge,Naira,Cedi,Birr,Kwacha,Taka,Kip,Kyat,Som,Manat,Lari,Dram,Tugrik,Sol,Boliviano,Guarani,Quetzal,Lempira,Colon,Balboa,Gourde,Pula,Dalasi,Ariary,Afghani,Ngultrum,Pataca"]}
+"Koruna,Leu,Lev,Hryvnia,Tenge,Naira,Cedi,Birr,Kwacha,Taka,Kip,Kyat,Som,Manat,Lari,Dram,Tugrik,Sol,Boliviano,Guarani,Quetzal,Lempira,Colon,Balboa,Gourde,Pula,Dalasi,Ariary,Afghani,Ngultrum,Pataca"]},
+{q:"Name a vegetable",g:[
+"Carrot,Broccoli,Potato,Lettuce","Onion,Corn,Spinach,Cucumber,Peas|pea,Celery,Cauliflower,Bell Pepper|pepper",
+"Cabbage,Zucchini|courgette,Mushroom,Asparagus,Kale,Garlic,Green Beans|green bean|string beans,Sweet Potato|yam,Eggplant|aubergine,Pumpkin,Beet|beetroot|beets,Radish",
+"Brussels Sprouts|brussel sprouts,Squash|butternut squash,Turnip,Leek,Artichoke,Okra,Arugula|rocket,Bok Choy|pak choi,Parsnip,Scallion|green onion|spring onion,Chard|swiss chard,Edamame",
+"Rutabaga|swede,Kohlrabi,Fennel,Jicama,Daikon,Shallot,Endive,Radicchio,Watercress,Collard Greens|collards,Mustard Greens,Celeriac|celery root,Taro,Cassava|yuca,Rhubarb,Romanesco,Sunchoke|jerusalem artichoke,Chayote,Lotus Root,Bamboo Shoots,Water Chestnut,Salsify,Nopales|nopal,Fiddlehead,Tomatillo,Broccolini"]},
+{q:"Name a bird",g:[
+"Eagle,Parrot,Owl,Pigeon","Chicken,Duck,Penguin,Crow,Sparrow,Robin,Flamingo,Swan",
+"Hawk,Seagull|gull,Turkey,Goose,Peacock,Ostrich,Hummingbird,Woodpecker,Blue Jay|bluejay|jay,Cardinal,Dove,Falcon,Raven",
+"Pelican,Toucan,Stork,Heron,Vulture,Canary,Finch,Swallow,Crane,Emu,Kiwi,Parakeet|budgie|budgerigar,Cockatoo,Macaw,Magpie,Quail,Pheasant,Albatross,Puffin,Starling,Kingfisher",
+"Wren,Warbler,Oriole,Lark,Nightingale,Mockingbird,Chickadee,Nuthatch,Thrush,Osprey,Kestrel,Condor,Ibis,Egret,Loon,Cormorant,Tern,Sandpiper,Plover,Grouse,Partridge,Cuckoo,Hornbill,Cassowary,Rhea,Kookaburra,Lyrebird,Roadrunner,Swift,Kite,Harrier,Buzzard,Grackle,Blackbird,Bluebird,Goldfinch,Waxwing,Tanager,Bunting,Shoebill,Spoonbill,Frigatebird,Booby,Gannet,Kea,Kakapo,Hoopoe,Secretary Bird,Quetzal,Motmot"]},
+{q:"Name an insect",g:[
+"Ant,Bee,Butterfly,Fly","Mosquito,Ladybug|ladybird,Grasshopper,Beetle,Wasp,Cockroach|roach,Moth,Dragonfly",
+"Cricket,Firefly|lightning bug,Praying Mantis|mantis,Termite,Flea,Hornet,Caterpillar,Bumblebee,Stink Bug,Cicada",
+"Locust,Earwig,Aphid,Gnat,Louse|lice,Weevil,Silverfish,Bedbug|bed bug,Horsefly,Mayfly,Damselfly,Stick Insect|walking stick,Katydid,Water Strider,Yellowjacket|yellow jacket",
+"Lacewing,Scarab,Dung Beetle,Stag Beetle,Fruit Fly,Midge,Thrips,Leafhopper,Antlion,Caddisfly,Stonefly,Sawfly,Crane Fly,Botfly,Tsetse Fly|tsetse,Mealworm,Glowworm,Booklouse,Springtail,Rhinoceros Beetle,Hercules Beetle,Monarch,Honeybee,Carpenter Ant,Fire Ant,June Bug,Boll Weevil,Assassin Bug,Water Boatman,Mole Cricket"]},
+{q:"Name a kind of tree",strip:/\s*trees?\s*$/i,g:[
+"Oak,Pine,Maple,Palm","Birch,Willow,Cherry,Apple,Redwood,Elm,Cedar",
+"Spruce,Fir,Ash,Sequoia,Walnut,Chestnut,Cypress,Magnolia,Eucalyptus,Aspen,Poplar",
+"Beech,Sycamore,Hickory,Dogwood,Juniper,Olive,Banyan,Baobab,Mahogany,Teak,Hemlock,Cottonwood,Linden,Ginkgo,Acacia,Mangrove",
+"Alder,Larch,Yew,Hawthorn,Hornbeam,Rowan,Tamarack,Locust,Catalpa,Sassafras,Sweetgum,Pecan,Ebony,Balsa,Rosewood,Kapok,Jacaranda,Monkey Puzzle,Douglas Fir,Hazel,Mulberry,Fig,Buckeye,Tulip,Redbud,Persimmon,Pawpaw,Boxelder,Osage Orange,Joshua,Dragon,Mesquite,Sandalwood,Neem,Cork Oak"]},
+{q:"Name a flower",g:[
+"Rose,Tulip,Sunflower,Daisy","Lily,Orchid,Daffodil,Lavender,Carnation,Dandelion",
+"Peony,Hydrangea,Poppy,Iris,Marigold,Violet,Lotus,Jasmine,Hibiscus,Cherry Blossom|sakura",
+"Chrysanthemum|mum,Lilac,Pansy,Petunia,Geranium,Begonia,Azalea,Camellia,Magnolia,Gardenia,Zinnia,Snapdragon,Buttercup,Bluebell,Hyacinth,Dahlia",
+"Foxglove,Freesia,Anemone,Ranunculus,Aster,Columbine,Delphinium,Larkspur,Gladiolus,Amaryllis,Crocus,Primrose,Forget Me Not,Morning Glory,Wisteria,Honeysuckle,Nasturtium,Cosmos,Heather,Edelweiss,Protea,Bird of Paradise,Plumeria|frangipani,Bougainvillea,Rhododendron,Sweet Pea,Lupine|lupin,Hollyhock,Verbena,Impatiens,Snowdrop,Lily of the Valley,Baby's Breath,Tuberose,Calla Lily,Water Lily,Clover,Thistle,Oleander"]},
+{q:"Name a kind of cheese",strip:/\s*cheese\s*$/i,g:[
+"Cheddar,Mozzarella,Swiss,Parmesan","Brie,Feta,Gouda,Blue|bleu,American,Cream,Provolone",
+"Goat|chevre,Ricotta,Monterey Jack|jack,Pepper Jack,Colby,Gruyere,Cottage,Camembert,Havarti",
+"Gorgonzola,Manchego,Muenster,Mascarpone,Halloumi,Burrata,Asiago,Emmental|emmentaler,Edam,Paneer,Queso Fresco,Cotija,Romano|pecorino romano|pecorino,Roquefort,Stilton,Fontina",
+"Limburger,Taleggio,Comte,Raclette,Jarlsberg,Oaxaca,Reblochon,Epoisses,Boursin,Neufchatel,Wensleydale,Red Leicester,Double Gloucester,Cheshire,Caerphilly,Gjetost|brunost,Kasseri,Mimolette,Morbier,Tilsit,Appenzeller,Tete de Moine,Scamorza,Stracchino,Provola,Quark,Labneh,Chhena,Port Salut,Cambozola,Humboldt Fog,Idiazabal,Mahon,Cabrales"]},
+{q:"Name a sport",g:[
+"Soccer,Basketball,Football|american football,Baseball","Tennis,Golf,Hockey|ice hockey,Swimming,Volleyball,Boxing",
+"Rugby,Cricket,Track|track and field|athletics|running,Wrestling,Gymnastics,Skiing,Surfing,Cycling,Badminton,Table Tennis|ping pong,Softball",
+"Lacrosse,Snowboarding,Skateboarding,Rowing,Fencing,Archery,Bowling,Figure Skating|ice skating,Diving,Water Polo,Karate,Judo,Taekwondo,Pickleball,Field Hockey,Handball",
+"Curling,Squash,Polo,Sailing,Equestrian|horse riding,Triathlon,Weightlifting,Bobsled|bobsleigh,Luge,Biathlon,Kayaking|canoeing,Rock Climbing|climbing,Racquetball,Ultimate|ultimate frisbee,Darts,Billiards|pool,Snooker,Netball,Kabaddi,Sumo,Jai Alai,Hurling,Speed Skating,Skeleton,Pentathlon,Decathlon,Motocross,Rodeo,Cheerleading,Dodgeball,Kickball,Paddleboarding,Windsurfing,Kitesurfing,Bocce,Croquet,Shot Put,Javelin,Pole Vault"]},
+{q:"Name a country in North or South America",g:[
+"United States|usa|us|america|united states of america,Canada,Mexico,Brazil","Argentina,Cuba,Colombia,Peru,Chile,Jamaica",
+"Venezuela,Costa Rica,Panama,Ecuador,Haiti,Dominican Republic,Bahamas,Guatemala",
+"Bolivia,Uruguay,Paraguay,Honduras,Nicaragua,El Salvador,Belize,Barbados,Trinidad and Tobago|trinidad",
+"Guyana,Suriname,Grenada,Saint Lucia|st lucia,Dominica,Antigua and Barbuda|antigua,Saint Kitts and Nevis|st kitts and nevis|st kitts,Saint Vincent and the Grenadines|st vincent"]},
+{q:"Name a capital city in Africa",g:[
+"Cairo,Nairobi","Pretoria|cape town|bloemfontein,Addis Ababa,Rabat,Accra,Abuja,Tunis,Algiers",
+"Dakar,Kampala,Tripoli,Khartoum,Mogadishu,Kigali,Harare,Luanda,Kinshasa,Lusaka",
+"Antananarivo,Maputo,Windhoek,Gaborone,Bamako,Freetown,Monrovia,Dodoma,Juba,Lilongwe,Niamey,Ndjamena,Yaounde,Brazzaville",
+"Yamoussoukro,Ouagadougou,Gitega|bujumbura,Praia,Bangui,Moroni,Djibouti,Malabo,Asmara,Mbabane|lobamba,Libreville,Banjul,Bissau,Conakry,Maseru,Nouakchott,Port Louis,Sao Tome,Victoria,Lome,Porto Novo|cotonou"]},
+{q:"Name a language",g:[
+"English,Spanish,French,Chinese|mandarin","German,Japanese,Italian,Arabic,Russian,Portuguese,Korean,Hindi",
+"Latin,Greek,Dutch,Hebrew,Swedish,Polish,Turkish,Vietnamese,Thai,Cantonese,Tagalog|filipino",
+"Bengali,Urdu,Persian|farsi,Swahili,Punjabi,Indonesian,Malay,Ukrainian,Czech,Norwegian,Danish,Finnish,Hungarian,Romanian,Tamil,Irish|gaelic,Taiwanese|hokkien",
+"Telugu,Marathi,Gujarati,Nepali,Burmese,Khmer,Lao,Mongolian,Tibetan,Welsh,Icelandic,Basque,Catalan,Serbian,Croatian,Bulgarian,Slovak,Slovenian,Lithuanian,Latvian,Estonian,Albanian,Armenian,Georgian,Kazakh,Uzbek,Pashto,Kurdish,Amharic,Somali,Hausa,Yoruba,Igbo,Zulu,Xhosa,Afrikaans,Maori,Hawaiian,Samoan,Navajo,Cherokee,Quechua,Guarani,Esperanto,Sanskrit,Yiddish,Hakka,Javanese,Sinhala,Malayalam,Kannada,Maltese,Luxembourgish,Belarusian,Macedonian,Bosnian,Azerbaijani,Tajik,Kyrgyz,Turkmen,Haitian Creole|creole"]},
+{q:"Name a color",g:[
+"Red,Blue,Green,Yellow","Purple,Orange,Pink,Black,White","Brown,Gray|grey,Teal,Turquoise,Gold,Silver,Navy,Maroon,Violet,Indigo",
+"Magenta,Cyan,Lavender,Beige,Tan,Coral,Crimson,Scarlet,Burgundy,Olive,Lime,Mint,Peach,Salmon,Aqua,Ivory,Cream,Khaki,Fuchsia",
+"Chartreuse,Vermilion,Cerulean,Periwinkle,Mauve,Taupe,Ochre,Sienna,Umber,Sepia,Azure,Cobalt,Sapphire,Emerald,Jade,Amber,Mustard,Rust,Copper,Bronze,Plum,Lilac,Rose,Ruby,Mahogany,Chestnut,Charcoal,Slate,Puce,Celadon,Viridian,Ultramarine,Carmine,Cerise,Saffron,Apricot,Champagne,Ecru,Fawn,Heliotrope,Amaranth,Aquamarine,Seafoam,Wisteria,Thistle,Orchid,Tangerine"]}
 ];
 
 // ---------- answer matching ----------
