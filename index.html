@@ -302,7 +302,46 @@ var PROMPTS=[
 "Spain,Sweden,Switzerland","South Africa,Saudi Arabia,Singapore,South Korea","Serbia,Syria,Somalia,Sudan,Sri Lanka,Senegal",
 "Slovakia,Slovenia,Samoa,South Sudan,Sierra Leone,Seychelles,Suriname",
 "San Marino,Solomon Islands,Saint Lucia|st lucia,Saint Kitts and Nevis|st kitts and nevis|st kitts,Saint Vincent and the Grenadines|st vincent,Sao Tome and Principe|sao tome"]},
-{q:"Name a country that starts with the letter B",g:["Brazil","Belgium,Bahamas,Bolivia","Bangladesh,Bulgaria,Barbados,Belarus","Belize,Botswana,Bahrain,Bhutan,Bosnia and Herzegovina|bosnia","Benin,Brunei,Burkina Faso,Burundi"]}
+{q:"Name a country that starts with the letter B",g:["Brazil","Belgium,Bahamas,Bolivia","Bangladesh,Bulgaria,Barbados,Belarus","Belize,Botswana,Bahrain,Bhutan,Bosnia and Herzegovina|bosnia","Benin,Brunei,Burkina Faso,Burundi"]},
+{q:"Name a planet or dwarf planet in our solar system",g:["Earth,Mars","Jupiter,Saturn,Venus","Mercury,Neptune,Pluto","Uranus","Ceres,Eris,Haumea,Makemake"]},
+{q:"Name a pasta shape",g:[
+"Spaghetti,Penne,Macaroni","Fusilli,Linguine,Fettuccine,Lasagna|lasagne,Ravioli","Rigatoni,Farfalle|bow tie|bowtie,Tortellini,Angel Hair|capellini,Ziti,Orzo",
+"Gnocchi,Rotini,Tagliatelle,Pappardelle,Bucatini,Orecchiette,Cannelloni,Manicotti,Shells|conchiglie",
+"Cavatappi,Ditalini,Gemelli,Campanelle,Radiatori,Vermicelli,Tortelloni,Paccheri,Casarecce,Mafaldine,Strozzapreti,Trofie,Cavatelli"]},
+{q:"Name a punctuation mark",g:[
+"Period|full stop,Comma,Question Mark","Exclamation Point|exclamation mark,Apostrophe,Quotation Marks|quotation mark|quotes","Colon,Semicolon,Hyphen,Parentheses|parenthesis",
+"Dash|em dash|en dash,Slash","Ellipsis,Braces|curly brackets,Square Brackets|brackets"]},
+{q:"Name a keyboard key that is not a letter or a number",g:[
+"Enter|return,Space|spacebar|space bar,Shift","Backspace|delete,Tab,Escape|esc,Control|ctrl","Caps Lock,Alt|option,Command|cmd",
+"Function|fn,Windows|win,Home,End,Insert,Page Up,Page Down","Print Screen,Scroll Lock,Num Lock,Pause|break"]},
+{q:"Name a polygon",g:[
+"Triangle,Square","Pentagon,Hexagon,Octagon,Rectangle","Rhombus|diamond,Trapezoid|trapezium,Parallelogram",
+"Heptagon|septagon,Nonagon,Decagon,Quadrilateral,Kite","Dodecagon,Hendecagon|undecagon,Icosagon"]},
+{q:"Name an instrument in a symphony orchestra",g:[
+"Violin,Flute,Trumpet","Cello,Clarinet,Trombone,Harp","Viola,Oboe,Tuba,French Horn|horn,Double Bass|bass|contrabass,Timpani|kettledrum",
+"Bassoon,Piccolo,Cymbals,Xylophone,Triangle,Snare Drum|snare,Bass Drum",
+"English Horn|cor anglais,Contrabassoon,Bass Clarinet,Celesta,Glockenspiel,Tubular Bells|chimes,Gong|tam tam,Marimba"]},
+{q:"Name a month that has 31 days",g:["December","January","July,August","March,October","May"]},
+{q:"Name a mammal that lives in the sea",g:[
+"Dolphin,Whale","Orca|killer whale,Seal","Sea Lion,Manatee,Sea Otter|otter,Walrus",
+"Porpoise,Narwhal,Beluga|beluga whale,Humpback Whale|humpback,Blue Whale,Polar Bear",
+"Dugong,Sperm Whale,Gray Whale|grey whale,Bowhead Whale|bowhead,Fin Whale,Minke Whale|minke,Elephant Seal,Fur Seal,Right Whale"]},
+{q:"Name one of the five oceans",g:["Pacific|pacific ocean","Atlantic|atlantic ocean","Indian|indian ocean","Arctic|arctic ocean","Southern|southern ocean|antarctic|antarctic ocean"]},
+{q:"Name a type of shark",strip:/\s*sharks?\s*$/i,g:[
+"Great White|white,Hammerhead","Tiger,Whale,Bull","Mako,Nurse,Reef,Blue",
+"Thresher,Basking,Lemon,Leopard,Goblin","Greenland,Megamouth,Wobbegong,Angel,Sand Tiger,Zebra,Cookiecutter,Blacktip,Whitetip|oceanic whitetip,Porbeagle,Frilled,Dogfish|spiny dogfish"]},
+{q:"Name a depth zone of the ocean",strip:/\s*zone\s*$/i,g:["Sunlight|epipelagic","Twilight|mesopelagic","Midnight|bathypelagic","Abyssal|abyss|abyssopelagic","Hadal|hadalpelagic|trench|trenches"]},
+{q:"Name a Greek god or goddess",g:[
+"Zeus,Poseidon,Hades","Athena,Apollo,Aphrodite,Ares","Hermes,Artemis,Hera,Dionysus","Hephaestus,Demeter,Persephone,Eros,Nike",
+"Hestia,Pan,Hecate,Helios,Nemesis,Iris,Hypnos,Thanatos,Selene,Eos,Tyche,Morpheus"]},
+{q:"Name a metric prefix",g:["Kilo,Mega","Giga,Milli,Centi","Micro,Nano,Tera","Deci,Pico,Deca|deka,Hecto,Peta","Femto,Atto,Exa,Zetta,Yotta,Zepto,Yocto,Ronna,Quetta,Ronto,Quecto"]},
+{q:"Name an animal of the Chinese zodiac",g:["Dragon,Tiger","Rat,Monkey,Snake","Horse,Rabbit,Dog","Pig,Ox,Rooster","Goat|sheep|ram"]},
+{q:"Name a layer of Earth's atmosphere",g:["Stratosphere","Troposphere","Mesosphere","Exosphere","Thermosphere"]},
+{q:"Name one of the five basic tastes",g:["Sweet","Salty|salt","Sour","Bitter","Umami|savory"]},
+{q:"Name a color of the Olympic rings",g:["Blue","Red","Yellow","Green","Black"]},
+{q:"Name a note in do re mi",g:["Do","Re,Mi","Fa","Sol|so,La","Ti|si"]},
+{q:"Name a county in the San Francisco Bay Area",g:["San Francisco","Santa Clara,Alameda","San Mateo,Marin","Napa,Sonoma,Contra Costa","Solano"]},
+{q:"Name one of Taiwan's six special municipalities",g:["Taipei","Kaohsiung","Taichung,Tainan","New Taipei","Taoyuan"]}
 ];
 
 // ---------- answer matching ----------
@@ -313,6 +352,7 @@ PROMPTS.forEach(function(P){P.keys=[];P.g.forEach(function(grp,t){grp.split(",")
   var forms=item.split("|");forms.forEach(function(f){P.keys.push({k:norm(f),name:forms[0],tier:t})})})})});
 function judge(P,raw){
   var tries=[norm(raw)];
+  if(P.strip)tries.push(norm(raw.replace(P.strip,"")));
   if(P.last){var w=raw.trim().split(/\s+/);if(w.length>1){tries.push(norm(w[w.length-1]));tries.push(norm(w.slice(-2).join(" ")))}}
   var i,j,x;
   for(i=0;i<tries.length;i++){x=tries[i];if(!x)continue;for(j=0;j<P.keys.length;j++)if(P.keys[j].k===x)return P.keys[j]}
@@ -410,6 +450,9 @@ var HINT="";
 function pad(n){return (n<10?"0":"")+n}
 
 icon($("mascot"),4);
+(function(){var c=document.createElement("canvas");c.width=c.height=64;var x=c.getContext("2d");
+  x.fillStyle="#0a5266";x.beginPath();x.arc(32,32,32,0,6.3);x.fill();creature(x,4,33,31,27);
+  var l=document.createElement("link");l.rel="icon";l.type="image/png";l.href=c.toDataURL("image/png");document.head.appendChild(l)})();
 TIERS.forEach(function(T,i){var li=document.createElement("li"),cv=document.createElement("canvas");cv.width=cv.height=80;icon(cv,i);
   var a=document.createElement("span");a.textContent=T.n;a.style.color=T.c;a.className="tn";
   var b=document.createElement("span");b.textContent=T.p;b.style.color=T.c;li.appendChild(cv);li.appendChild(a);li.appendChild(b);$("tiers").appendChild(li)});
@@ -560,7 +603,7 @@ function drawBackdrop(x,i,w,h){
     gFish(x,100,100,2.3,"#ff9f43",1);gFish(x,w-110,90,2,"#b18cff",-1);gFish(x,w-70,210,1.7,"#ffd166",-1);gFish(x,70,220,1.5,"#ff6fa0",1)}}
 
 // ---------- photo strip ----------
-var RANKS=[{n:"surface skimmer",min:0,c:"#9be7f0"},{n:"small fry",min:1200,c:"#ffd166"},{n:"good catch",min:2400,c:"#ff9f43"},{n:"deep haul",min:3700,c:"#b18cff"},{n:"the big catch",min:5000,c:"#ff6fa0"}];
+var RANKS=[{n:"surface skimmer",min:0,c:"#9be7f0"},{n:"small fry",min:1200,c:"#ffd166"},{n:"good catch",min:2400,c:"#ff9f43"},{n:"deep haul",min:3700,c:"#b18cff"},{n:"the hidden kingdom",min:5000,c:"#ff6fa0"}];
 function rankIdx(t){for(var i=RANKS.length-1;i>=0;i--)if(t>=RANKS[i].min)return i;return 0}
 function rankFor(t){return RANKS[rankIdx(t)].n}
 function buildRankChart(){
@@ -634,7 +677,10 @@ function drawStrip(rank){
   x.fillStyle="rgba(241,251,250,.25)";x.fillRect(M,fy+14,PW,2);
   x.fillStyle=MU;x.font="500 14px "+Mo;x.fillText("total / "+MAXPTS.toLocaleString("en-US"),M,fy+56);
   x.fillStyle=T;x.font="800 84px "+D;x.fillText(total.toLocaleString("en-US"),M-4,fy+132);
-  x.fillStyle=RANKS[rankIdx(total)].c;fit(x,"> "+rank,PW,"700 %px "+Mo,24);x.fillText("> "+rank,M,fy+168)}
+  x.fillStyle=RANKS[rankIdx(total)].c;fit(x,"> "+rank,PW-250,"700 %px "+Mo,24);x.fillText("> "+rank,M,fy+168);
+  x.textAlign="right";x.fillStyle=MU;x.font="500 13px "+Mo;x.fillText("Play it:",W-M-2,fy+50);
+  x.fillStyle=T;x.font="700 13px "+Mo;x.fillText("https://krill-shot.vercel.app/",W-M-2,fy+70);x.textAlign="left";
+  [[3,-.14],[2,.1],[1,-.08],[0,.14]].forEach(function(k,j){x.save();x.translate(W-M-28-j*50,fy+104);x.rotate(k[1]);x.drawImage(sticker(k[0]),-27,-27,54,54);x.restore()})}
 
 $("save").onclick=function(){
   $("strip").toBlob(function(b){var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="krill-shot-strip.png";
