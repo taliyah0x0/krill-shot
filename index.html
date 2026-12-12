@@ -149,6 +149,18 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
 .rc-legend li{display:flex;align-items:center;gap:10px;padding:5px 8px;border-radius:6px}
 .rc-legend li span:first-of-type{flex:1;font-weight:700}.rc-legend li span:last-child{color:#b9dcde;font-variant-numeric:tabular-nums}
 .rc-legend em{width:12px;height:12px;border-radius:3px;flex:none}.rc-legend .me{background:rgba(255,255,255,.1);outline:1px solid rgba(255,255,255,.25)}
+.menu{display:inline-block;position:relative;vertical-align:top;margin-left:6px}
+.menu summary{list-style:none;display:inline-block;color:var(--text)}.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:" +"}.menu[open] summary::after{content:" x"}
+.menulist{position:absolute;right:0;top:calc(100% + 6px);z-index:5;min-width:220px;display:flex;flex-direction:column;text-align:left;
+  background:rgba(5,28,38,.96);border:1px solid rgba(255,255,255,.2);border-radius:10px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.menulist a{padding:11px 14px;color:var(--text);text-decoration:none;font-size:13px;font-weight:700;border-top:1px solid rgba(255,255,255,.1)}
+.menulist a:first-child{border-top:0}.menulist a:hover,.menulist a:focus-visible{background:rgba(255,122,107,.22)}
+.menulist a::after{content:" \2197";color:var(--amber)}
+.tools{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:8px}
+.tools .mini{margin:0;line-height:1.4}.tools .menu{margin:0;display:block}.menu summary{display:block}
+.credit{align-self:center;margin-top:8px;padding:7px 16px;border-radius:99px;background:rgba(5,28,38,.84);border:1px solid rgba(255,255,255,.14);font-size:12px;color:#d6ecec}
+.credit a{color:var(--amber);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -156,7 +168,13 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
 <div class="wrap">
   <header class="top">
     <div class="logo">krill shot<i>.</i><canvas id="mascot" width="120" height="120" aria-hidden="true"></canvas></div>
-    <div class="tally"><b id="total">0</b><span id="progress">points</span><br><button class="btn ghost mini" id="mute">sound: on</button></div>
+    <div class="tally"><b id="total">0</b><span id="progress">points</span>
+      <div class="tools"><button class="btn ghost mini" id="mute">sound: on</button>
+      <details class="menu"><summary class="btn ghost mini">more games</summary>
+        <div class="menulist">
+          <a href="https://snapdle-pi.vercel.app/" target="_blank" rel="noopener">Snapdle</a>
+          <a href="https://connections-photobooth-pi.vercel.app/" target="_blank" rel="noopener">Connections Photobooth</a>
+        </div></details></div></div>
   </header>
 
   <main class="stage" id="stage">
@@ -207,6 +225,8 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
       <div id="answers"></div>
     </section>
   </section>
+
+  <footer class="credit">Made by <a href="https://linktr.ee/taliyahengineering" target="_blank" rel="noopener">Taliyah</a></footer>
 </div>
 
 <script>
@@ -355,7 +375,70 @@ var PROMPTS=[
 {q:"Name a color of the Olympic rings",g:["Blue","Red","Yellow","Green","Black"]},
 {q:"Name a note in do re mi",g:["Do","Re,Mi","Fa","Sol|so,La","Ti|si"]},
 {q:"Name a county in the San Francisco Bay Area",g:["San Francisco","Santa Clara,Alameda","San Mateo,Marin","Napa,Sonoma,Contra Costa","Solano"]},
-{q:"Name one of Taiwan's six special municipalities",g:["Taipei","Kaohsiung","Taichung,Tainan","New Taipei","Taoyuan"]}
+{q:"Name one of Taiwan's six special municipalities",g:["Taipei","Kaohsiung","Taichung,Tainan","New Taipei","Taoyuan"]},
+{q:"Name a country in the European Union",g:[
+"France,Germany,Italy,Spain","Netherlands|holland,Belgium,Ireland,Poland,Sweden,Greece,Portugal","Austria,Denmark,Finland,Czechia|czech republic,Hungary,Romania",
+"Croatia,Bulgaria,Slovakia,Slovenia,Luxembourg,Estonia","Lithuania,Latvia,Malta,Cyprus"]},
+{q:"Name a US national park",strip:/\s*national park\s*$/i,g:[
+"Yellowstone,Yosemite,Grand Canyon",
+"Zion,Glacier,Joshua Tree,Death Valley,Everglades,Rocky Mountain,Great Smoky Mountains|smoky mountains|great smokies|smokies",
+"Acadia,Arches,Bryce Canyon|bryce,Denali,Olympic,Sequoia,Grand Teton|teton|tetons,Redwood,Badlands,Mount Rainier|rainier|mt rainier,Shenandoah",
+"Canyonlands,Capitol Reef,Crater Lake,Big Bend,Carlsbad Caverns,Haleakala,Hawaii Volcanoes|volcanoes,Mesa Verde,Mammoth Cave,Hot Springs,Petrified Forest,Saguaro,Kings Canyon,Glacier Bay,Channel Islands,Pinnacles,Lassen Volcanic|lassen,White Sands,Great Sand Dunes",
+"American Samoa,Biscayne,Black Canyon of the Gunnison|black canyon,Congaree,Cuyahoga Valley,Dry Tortugas,Gates of the Arctic,Gateway Arch,Great Basin,Guadalupe Mountains,Indiana Dunes,Isle Royale,Katmai,Kenai Fjords,Kobuk Valley,Lake Clark,New River Gorge,North Cascades,Theodore Roosevelt,Virgin Islands,Voyageurs,Wind Cave,Wrangell St Elias|wrangell"]},
+{q:"Name a bone in the human body",strip:/\s*bones?\s*$/i,g:[
+"Skull|cranium,Femur,Rib|ribs,Spine|vertebra|vertebrae|backbone","Tibia,Humerus,Pelvis|hip,Clavicle|collarbone,Jaw|mandible|jawbone",
+"Fibula,Radius,Ulna,Patella|kneecap,Scapula|shoulder blade,Sternum|breastbone",
+"Coccyx|tailbone,Sacrum,Phalanges|phalanx,Metacarpals|metacarpal,Metatarsals|metatarsal,Carpals|carpal,Tarsals|tarsal,Maxilla",
+"Stapes|stirrup,Incus|anvil,Malleus|hammer,Hyoid,Talus,Calcaneus|heel,Scaphoid,Lunate,Sphenoid,Ethmoid,Vomer,Zygomatic|cheekbone,Atlas,Axis,Ilium,Ischium,Pubis,Occipital,Parietal,Temporal,Frontal,Cuboid,Navicular,Hamate,Capitate"]},
+{q:"Name a dog breed",g:[
+"Labrador|labrador retriever|lab,Golden Retriever,German Shepherd,Poodle",
+"Bulldog|english bulldog,Beagle,Husky|siberian husky,Chihuahua,Pug,Dachshund,Rottweiler,Corgi|pembroke welsh corgi|welsh corgi",
+"Boxer,Great Dane,Doberman|doberman pinscher,Shih Tzu,Pomeranian,Border Collie,Dalmatian,French Bulldog|frenchie,Yorkshire Terrier|yorkie,Cocker Spaniel,Greyhound,Pit Bull|pitbull",
+"Australian Shepherd|aussie,Shiba Inu|shiba,Saint Bernard|st bernard,Maltese,Bernese Mountain Dog|bernese,Akita,Samoyed,Boston Terrier,Collie,Jack Russell Terrier|jack russell,Chow Chow|chow,Mastiff,Newfoundland,Basset Hound,Bloodhound,Whippet,Havanese,Bichon Frise|bichon,Schnauzer,Weimaraner,Cavalier King Charles Spaniel|cavalier",
+"Vizsla,Rhodesian Ridgeback,Alaskan Malamute|malamute,Papillon,Shar Pei,Irish Setter,Irish Wolfhound,Afghan Hound,Borzoi,Basenji,Saluki,Pekingese,Lhasa Apso,Great Pyrenees,Airedale Terrier|airedale,Scottish Terrier|scottie,West Highland Terrier|westie,Bull Terrier,Springer Spaniel|english springer spaniel,Pointer,Keeshond,Komondor,Leonberger,Old English Sheepdog,Shetland Sheepdog|sheltie,Australian Cattle Dog|blue heeler|heeler,Belgian Malinois|malinois,Cane Corso,Xoloitzcuintli|xolo,Bedlington Terrier,Dogue de Bordeaux"]},
+{q:"Name a fruit",g:[
+"Apple,Banana,Orange,Strawberry","Grape|grapes,Watermelon,Mango,Pineapple,Blueberry,Peach,Pear,Cherry,Lemon",
+"Kiwi,Raspberry,Lime,Plum,Coconut,Grapefruit,Avocado,Blackberry,Cantaloupe,Tomato,Apricot,Papaya,Pomegranate",
+"Fig,Nectarine,Honeydew,Tangerine,Clementine,Mandarin,Cranberry,Guava,Passion Fruit|passionfruit,Dragon Fruit|dragonfruit|pitaya,Lychee,Date,Persimmon,Olive",
+"Kumquat,Starfruit|carambola,Durian,Jackfruit,Plantain,Quince,Mulberry,Gooseberry,Elderberry,Boysenberry,Currant,Rambutan,Longan,Mangosteen,Soursop,Tamarind,Pomelo,Yuzu,Loquat,Jujube,Breadfruit,Ackee,Cherimoya,Pawpaw,Prickly Pear,Huckleberry,Salak"]},
+{q:"Name a herb or spice",g:[
+"Cinnamon,Basil,Pepper|black pepper,Oregano","Garlic,Ginger,Paprika,Cumin,Parsley,Thyme,Rosemary",
+"Mint,Cilantro|coriander,Nutmeg,Turmeric,Chili|chili powder|chilli,Dill,Sage,Vanilla,Cayenne",
+"Cloves|clove,Cardamom,Bay Leaf|bay leaves,Saffron,Mustard|mustard seed,Fennel,Chives,Tarragon,Allspice,Star Anise|anise",
+"Sumac,Marjoram,Caraway,Fenugreek,Lemongrass,Juniper,Mace,Savory,Lavender,Asafoetida,Nigella,Galangal,Sichuan Pepper|szechuan pepper,Zaatar,Wasabi,Horseradish,Chervil,Lovage,Epazote"]},
+{q:"Name a capital city in Europe",g:[
+"Paris,London,Rome,Berlin,Madrid","Athens,Dublin,Amsterdam,Vienna,Lisbon,Moscow,Stockholm",
+"Brussels,Copenhagen,Oslo,Prague,Budapest,Warsaw,Helsinki,Bern,Kyiv|kiev,Reykjavik",
+"Bucharest,Sofia,Belgrade,Zagreb,Bratislava,Ljubljana,Luxembourg|luxembourg city,Tallinn,Riga,Vilnius,Monaco,Valletta,Minsk,Vatican City|vatican",
+"Tirana,Sarajevo,Podgorica,Skopje,Chisinau,Pristina,Vaduz,Andorra la Vella,San Marino,Nicosia"]},
+{q:"Name a capital city in Asia",g:[
+"Tokyo,Beijing|peking","Seoul,Bangkok,New Delhi|delhi,Singapore,Hanoi,Manila",
+"Taipei,Jakarta,Kuala Lumpur,Kathmandu,Baghdad,Tehran,Kabul,Islamabad,Riyadh,Jerusalem,Pyongyang",
+"Dhaka,Ulaanbaatar|ulan bator,Phnom Penh,Doha,Abu Dhabi,Damascus,Beirut,Amman,Colombo,Vientiane,Kuwait City,Tashkent,Ankara",
+"Astana|nur sultan,Bishkek,Dushanbe,Ashgabat,Thimphu,Male,Naypyidaw|naypyitaw,Bandar Seri Begawan,Dili,Muscat,Manama,Sanaa,Yerevan,Baku,Tbilisi"]},
+{q:"Name a constellation",g:[
+"Orion,Ursa Major|big dipper|great bear","Ursa Minor|little dipper,Cassiopeia,Scorpius|scorpio,Leo,Gemini,Taurus",
+"Pegasus,Andromeda,Aries,Virgo,Sagittarius,Cancer,Pisces,Libra,Aquarius,Capricornus|capricorn,Draco,Cygnus",
+"Hercules,Lyra,Canis Major,Perseus,Centaurus,Crux|southern cross,Aquila,Hydra,Phoenix,Cepheus,Canis Minor,Bootes",
+"Ophiuchus,Lupus,Corvus,Delphinus,Auriga,Eridanus,Cetus,Carina,Vela,Puppis,Lepus,Monoceros,Corona Borealis,Lynx,Pavo,Tucana,Volans,Dorado,Columba,Serpens,Sagitta,Vulpecula,Lacerta,Camelopardalis,Triangulum,Grus,Ara,Pyxis,Fornax,Sculptor"]},
+{q:"Name a gemstone",g:[
+"Diamond,Ruby,Emerald","Sapphire,Pearl,Opal,Amethyst","Topaz,Jade,Garnet,Turquoise,Aquamarine,Quartz",
+"Onyx,Amber,Peridot,Citrine,Tanzanite,Lapis Lazuli|lapis,Moonstone,Tourmaline",
+"Zircon,Alexandrite,Spinel,Agate,Jasper,Obsidian,Malachite,Morganite,Tiger's Eye|tiger eye,Carnelian,Bloodstone,Iolite,Kunzite,Labradorite,Sunstone,Beryl,Chrysoprase,Rhodonite,Jet"]},
+{q:"Name a sea creature",g:[
+"Shark,Dolphin,Whale,Octopus","Jellyfish,Crab,Starfish|sea star,Turtle|sea turtle,Squid,Lobster,Seahorse,Clownfish",
+"Shrimp,Seal,Stingray|ray,Eel,Orca|killer whale,Oyster,Clam,Pufferfish|puffer fish|blowfish|puffer,Swordfish,Tuna,Salmon",
+"Manta Ray,Sea Urchin|urchin,Anemone|sea anemone,Coral,Krill,Walrus,Manatee,Narwhal,Barracuda,Anglerfish,Sea Lion,Otter|sea otter,Mussel,Scallop,Sea Cucumber,Cuttlefish",
+"Nautilus,Nudibranch|sea slug,Plankton,Barnacle,Marlin,Moray|moray eel,Lionfish,Mantis Shrimp,Horseshoe Crab,Sponge|sea sponge,Dugong,Isopod,Tube Worm,Sunfish|mola mola|mola,Coelacanth,Hagfish,Lamprey,Sea Snake,Flounder,Halibut,Grouper,Mahi Mahi,Sailfish,Hermit Crab,Conch,Limpet,Sand Dollar,Sea Dragon|seadragon,Blobfish"]},
+{q:"Name a dinosaur",g:[
+"Tyrannosaurus|t rex|trex|tyrannosaurus rex,Triceratops,Velociraptor|raptor","Stegosaurus,Brachiosaurus,Brontosaurus,Spinosaurus",
+"Diplodocus,Ankylosaurus,Allosaurus,Apatosaurus,Iguanodon",
+"Parasaurolophus,Pachycephalosaurus,Dilophosaurus,Compsognathus,Giganotosaurus,Carnotaurus,Archaeopteryx,Deinonychus,Utahraptor",
+"Therizinosaurus,Baryonyx,Gallimimus,Oviraptor,Protoceratops,Styracosaurus,Argentinosaurus,Microraptor,Maiasaura,Coelophysis,Troodon,Albertosaurus,Ceratosaurus,Corythosaurus,Edmontosaurus,Kentrosaurus,Plateosaurus,Psittacosaurus,Megalosaurus,Mamenchisaurus,Titanosaurus,Dreadnoughtus,Suchomimus,Yutyrannus,Sinosauropteryx"]},
+{q:"Name a currency",g:[
+"Dollar,Euro,Pound|pound sterling","Yen,Peso,Yuan|renminbi|rmb,Rupee,Franc","Won,Ruble|rouble,Dinar,Krona|krone|kroner,Real,Rand,Baht,Lira",
+"Shekel,Dirham,Riyal|rial,Zloty,Ringgit,Rupiah,Dong,Forint,Shilling",
+"Koruna,Leu,Lev,Hryvnia,Tenge,Naira,Cedi,Birr,Kwacha,Taka,Kip,Kyat,Som,Manat,Lari,Dram,Tugrik,Sol,Boliviano,Guarani,Quetzal,Lempira,Colon,Balboa,Gourde,Pula,Dalasi,Ariary,Afghani,Ngultrum,Pataca"]}
 ];
 
 // ---------- answer matching ----------
