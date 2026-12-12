@@ -4,6 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Krill Shot photobooth</title>
+<meta name="description" content="A photobooth trivia game. Answer 4 questions, score more for rare answers, and get a photo strip of your reactions.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krill Shot">
+<meta property="og:title" content="Krill Shot: the rare answer photobooth game">
+<meta property="og:description" content="Answer 4 questions. Rare answers reel in more points. Take home a photo strip of your reactions.">
+<meta property="og:url" content="https://krill-shot.vercel.app/">
+<meta property="og:image" content="https://krill-shot.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Krill Shot logo with a pink krill and sea creatures under the sea">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Krill Shot: the rare answer photobooth game">
+<meta name="twitter:description" content="Answer 4 questions. Rare answers reel in more points. Take home a photo strip of your reactions.">
+<meta name="twitter:image" content="https://krill-shot.vercel.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
@@ -158,9 +172,9 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
     </section>
 
     <section class="card" id="intro">
-      <h1>four prompts. four photos. one strip.</h1>
+      <h1>4 questions. rare answers reel in more points.</h1>
       <ul class="tiers" id="tiers"></ul>
-      <p class="fine">rarer answers score more. faster answers add up to 500.</p>
+      <p class="fine">get more points for answering quickly!</p>
       <div class="row"><button class="btn" id="open">start</button></div>
       <p class="fine" id="camMsg"></p>
     </section>
@@ -402,8 +416,9 @@ function creature(x,t,cx,cy,r){
     for(i=6;i>=0;i--)ell(seg[i][0],seg[i][1],seg[i][2],seg[i][2]*.92,i%2?l:c);
     eye(-.62,.14,.15);smile(-.5,.36,.08);blush(-.36,.32);
   }else{ // bubble
-    x.beginPath();x.arc(0,0,.7,0,6.3);x.fillStyle="rgba(190,235,240,.25)";x.fill();x.strokeStyle="rgba(230,250,250,.9)";x.lineWidth=.07;x.stroke();
-    x.beginPath();x.arc(0,0,.5,1.1*P,1.45*P);x.lineWidth=.09;x.stroke();circ(.3,.34,.06,"rgba(230,250,250,.8)");
+    x.beginPath();x.arc(0,0,.7,0,6.3);x.fillStyle="#3f9fb5";x.fill();x.strokeStyle="#1d6f85";x.lineWidth=.09;x.stroke();
+    x.beginPath();x.arc(0,0,.48,1.1*P,1.45*P);x.strokeStyle="#d9f4f7";x.lineWidth=.09;x.stroke();circ(.28,.32,.07,"#8fd3e0");
+    eye(-.2,.02,.11);eye(.2,.02,.11);x.beginPath();x.arc(0,.42,.12,1.2*P,1.8*P);x.strokeStyle=dk;x.lineWidth=.055;x.stroke();
   }
   x.restore()}
 var stickerCache={};
